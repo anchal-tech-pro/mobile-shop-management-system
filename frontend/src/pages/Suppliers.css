@@ -1,0 +1,177 @@
+
+.suppliers-page {
+  width: 100%;
+  padding: 25px;
+  box-sizing: border-box;
+  color: #1f2937;
+}
+
+.suppliers-page .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.suppliers-page h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.suppliers-page .primary-btn,
+.suppliers-page .secondary-btn,
+.suppliers-page .edit-btn,
+.suppliers-page .delete-btn {
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.suppliers-page .primary-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.suppliers-page .secondary-btn {
+  background: #e5e7eb;
+  color: #1f2937;
+}
+
+.suppliers-page .supplier-form {
+  background: white;
+  padding: 22px;
+  margin-bottom: 22px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.suppliers-page .form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.suppliers-page .form-grid input,
+.suppliers-page .form-grid textarea,
+.suppliers-page .customer-toolbar input {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+.suppliers-page .form-grid textarea {
+  min-height: 85px;
+  resize: vertical;
+  grid-column: 1 / -1;
+}
+
+.suppliers-page .form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.suppliers-page .success-message {
+  padding: 12px;
+  margin-bottom: 15px;
+  background: #dcfce7;
+  color: #166534;
+  border-radius: 6px;
+}
+
+.suppliers-page .error-message {
+  padding: 12px;
+  margin-bottom: 15px;
+  background: #fee2e2;
+  color: #991b1b;
+  border-radius: 6px;
+}
+
+.suppliers-page .customer-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.suppliers-page .customer-toolbar input {
+  max-width: 350px;
+}
+
+.suppliers-page .customer-count {
+  font-weight: 600;
+}
+
+.suppliers-page .table-container {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.suppliers-page .customer-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+.suppliers-page .customer-table th,
+.suppliers-page .customer-table td {
+  padding: 13px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.suppliers-page .customer-table th {
+  background: #f3f4f6;
+  font-weight: 700;
+}
+
+.suppliers-page .table-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.suppliers-page .edit-btn {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.suppliers-page .delete-btn {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.suppliers-page .empty-message {
+  padding: 25px;
+  text-align: center;
+  color: #6b7280;
+}
+
+@media (max-width: 650px) {
+  .suppliers-page {
+    padding: 15px;
+  }
+
+  .suppliers-page .page-header,
+  .suppliers-page .customer-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .suppliers-page .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .suppliers-page .form-grid textarea {
+    grid-column: auto;
+  }
+}

@@ -1,0 +1,247 @@
+
+/* ================================
+   MOBILE INVENTORY PAGE
+================================ */
+
+.mobile-inventory-page {
+  padding: 28px;
+  max-width: 1500px;
+  margin: 0 auto;
+  color: #1e293b;
+  box-sizing: border-box;
+}
+
+.mobile-inventory-page * {
+  box-sizing: border-box;
+}
+
+/* Page heading */
+
+.mobile-inventory-page .dashboard-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.mobile-inventory-page .dashboard-heading h1 {
+  font-size: 30px;
+  font-weight: 750;
+  color: #172554;
+  margin-bottom: 8px;
+}
+
+.mobile-inventory-page .dashboard-heading p {
+  color: #64748b;
+  margin-bottom: 18px;
+}
+
+/* Buttons */
+
+.mobile-inventory-page button {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 17px;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+  margin: 4px;
+}
+
+.mobile-inventory-page button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.mobile-inventory-page button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Add/Edit form and panels */
+
+.mobile-inventory-page .dashboard-panel {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 22px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+}
+
+.mobile-inventory-page .dashboard-panel h2 {
+  font-size: 20px;
+  color: #1e293b;
+  margin: 0 0 20px;
+}
+
+/* Add/Edit form */
+
+.mobile-inventory-page .dashboard-panel form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 16px;
+}
+
+.mobile-inventory-page .dashboard-panel form > div {
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.mobile-inventory-page label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 8px;
+}
+
+.mobile-inventory-page input,
+.mobile-inventory-page textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 11px 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 14px;
+  outline: none;
+}
+
+.mobile-inventory-page input:focus,
+.mobile-inventory-page textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.mobile-inventory-page textarea {
+  min-height: 44px;
+  resize: vertical;
+}
+
+.mobile-inventory-page .dashboard-panel form button {
+  min-width: 120px;
+}
+
+/* Inventory filters */
+
+.mobile-inventory-page .dashboard-panel > form {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.mobile-inventory-page .dashboard-panel > form input {
+  flex: 1;
+  min-width: 200px;
+  width: auto;
+}
+
+.mobile-inventory-page .dashboard-panel > div:not(.dashboard-heading) {
+  max-width: 100%;
+}
+
+.mobile-inventory-page .dashboard-panel hr {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin: 20px 0;
+}
+
+/* Inventory table */
+
+.mobile-inventory-page .dashboard-panel table {
+  width: 100%;
+  border-collapse: separate !important;
+  border-spacing: 0;
+  min-width: 850px;
+  font-size: 14px;
+}
+
+.mobile-inventory-page .dashboard-panel thead {
+  background: #eff6ff;
+}
+
+.mobile-inventory-page .dashboard-panel th {
+  padding: 15px 13px;
+  color: #1e40af;
+  font-weight: 700;
+  border-bottom: 2px solid #dbeafe;
+  white-space: nowrap;
+}
+
+.mobile-inventory-page .dashboard-panel td {
+  padding: 14px 13px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #475569;
+  white-space: nowrap;
+}
+
+.mobile-inventory-page .dashboard-panel tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* Table action buttons */
+
+.mobile-inventory-page .dashboard-panel td button {
+  padding: 7px 12px;
+  font-size: 12px;
+  margin: 2px;
+}
+
+.mobile-inventory-page .dashboard-panel td button:last-child {
+  background: #dc2626;
+}
+
+.mobile-inventory-page .dashboard-panel td button:last-child:hover {
+  background: #b91c1c;
+}
+
+/* Responsive design */
+
+@media (max-width: 900px) {
+  .mobile-inventory-page {
+    padding: 18px;
+  }
+
+  .mobile-inventory-page .dashboard-heading h1 {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 600px) {
+  .mobile-inventory-page {
+    padding: 12px;
+  }
+
+  .mobile-inventory-page .dashboard-panel {
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  .mobile-inventory-page .dashboard-panel form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .mobile-inventory-page .dashboard-panel form > div {
+    width: 100%;
+  }
+
+  .mobile-inventory-page .dashboard-panel form button {
+    width: 100%;
+  }
+
+  .mobile-inventory-page .dashboard-panel > form input {
+    width: 100%;
+  }
+
+  .mobile-inventory-page .dashboard-heading h1 {
+    font-size: 23px;
+  }
+}

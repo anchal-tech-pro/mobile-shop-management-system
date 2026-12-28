@@ -1,0 +1,19 @@
+
+package com.mobileshop.repository;
+
+import com.mobileshop.entity.Customer;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import java.util.Optional;
+
+@Repository
+public interface CustomerRepository
+        extends JpaRepository<Customer, Long> {
+
+    Optional<Customer> findByEmailIgnoreCase(String email);
+
+    boolean existsByEmailIgnoreCase(String email);
+
+    boolean existsByPhone(String phone);
+}
